@@ -347,6 +347,42 @@ section {
   font-weight: 500;
 }
 
+.papers-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.paper-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.paper-item:last-child {
+  border-bottom: none;
+}
+
+.paper-title {
+  display: block;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.paper-authors {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.pc-group-label {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 2rem 0 1rem;
+}
+
 .note {
   color: var(--text-muted);
   font-size: 0.85rem;
