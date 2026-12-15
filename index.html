@@ -31,7 +31,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-  <link rel="stylesheet" href="style.css?v=20261212-speakers-2">
+  <link rel="stylesheet" href="style.css?v=20261215-speaker-talks">
 </head>
 <body>
 
@@ -130,19 +130,37 @@
           <img src="Images/Speakers/Sarah Ostadabbas.jpg" alt="Sarah Ostadabbas" class="profile-img profile-sarah">
           <h3>Dr. Sarah Ostadabbas</h3>
           <p class="affiliation">Associate Professor, Northeastern University</p>
-          <p class="bio" tabindex="0" role="region" aria-label="Sarah Ostadabbas biography">Professor Sarah Ostadabbas is an Associate Professor of Electrical and Computer Engineering at Northeastern University, where she directs the Augmented Cognition Laboratory (ACLab) and Women in Engineering (WIE) and serves as Associate Director of the Physical AI Research (PAIR) Initiative. Her research focuses on data-efficient visual intelligence, motion-aware video understanding, and physics-aware video generation, with applications in healthcare, robotics, and defense. She introduced the &ldquo;Small Data&rdquo; paradigm as a counterpoint to Big Data and teaches Machine Learning with Small Data. She has co-authored over 160 peer-reviewed publications and led research funded by federal agencies and major industry partners. Her honors include the NSF CAREER Award, Sony Faculty Innovation Award, and Northeastern&rsquo;s Constantinos Mavroidis Translational Research Award. She is a Faculty Fellow of Northeastern&rsquo;s College of Engineering and will serve as WACV Program Chair in 2028.</p>
+          <div class="bio" tabindex="0" role="region" aria-label="Sarah Ostadabbas talk and biography">
+            <h4 class="talk-title">From One View to a Persistent World: Toward Explorable World Models for Autonomous Mobility</h4>
+            <h4>Abstract</h4>
+            <p>Most video world models operate on a perspective frustum: at any instant they observe only a narrow cone of the surrounding scene, leaving the majority of the environment unmodeled. This is a poor foundation for the kind of spatial reasoning autonomous mobility depends on, which requires complete spatial coverage, a unified geometric frame across platforms and time, and consistency in places the system has already seen. This talk presents two steps toward closing that gap. PanoWorld generates a full 360&deg; video directly from a single perspective image, using light geometry losses, tied to monocular depth and point-track consistency, that teach a video diffusion model to respect scene geometry without sacrificing visual quality, producing panoramic worlds that stay geometrically consistent as the camera moves. RoamWorld addresses a harder problem: free-roaming exploration, where a camera departs from its start, explores new ground, and returns. We show that conditioning generation on accumulated scene memory is not enough, since a generator can still reinterpret a nearly complete memory render, and introduce memory anchoring, which enforces previously observed content during sampling rather than merely suggesting it. Across out-and-back, detour, and closed-loop trajectories, this yields persistent, revisitable 360&deg; worlds built from nothing but a single starting image and a sequence of motion commands, a step toward world models autonomous mobility systems can actually trust to remember.</p>
+            <h4>Biography</h4>
+            <p>Professor Sarah Ostadabbas is an Associate Professor of Electrical and Computer Engineering at Northeastern University, where she directs the Augmented Cognition Laboratory (ACLab) and Women in Engineering (WIE) and serves as Associate Director of the Physical AI Research (PAIR) Initiative. Her research focuses on data-efficient visual intelligence, motion-aware video understanding, and physics-aware video generation, with applications in healthcare, robotics, and defense. She introduced the &ldquo;Small Data&rdquo; paradigm as a counterpoint to Big Data and teaches Machine Learning with Small Data. She has co-authored over 160 peer-reviewed publications and led research funded by federal agencies and major industry partners. Her honors include the NSF CAREER Award, Sony Faculty Innovation Award, and Northeastern&rsquo;s Constantinos Mavroidis Translational Research Award. She is a Faculty Fellow of Northeastern&rsquo;s College of Engineering and will serve as WACV Program Chair in 2028.</p>
+          </div>
         </div>
         <div class="profile-card">
           <img src="Images/Speakers/Amr Abdelraouf.jpg" alt="Amr Abdelraouf" class="profile-img">
           <h3>Dr. Amr Abdelraouf</h3>
           <p class="affiliation">Applied Scientist, Amazon Last Mile</p>
-          <p class="bio" tabindex="0" role="region" aria-label="Amr Abdelraouf biography">Amr Abdelraouf is an Applied Scientist at Amazon Last Mile, where he develops computer vision and machine learning solutions for geospatial mapping and driver safety. His research interests include applied CV/ML, resource-constrained and on-device AI, connected autonomous vehicles, and intelligent transportation systems. Prior to joining Amazon, he was a Research Scientist at Toyota InfoTech Labs. He holds a Ph.D. from the University of Central Florida, an M.Sc. from the Technical University of Munich, and a B.Sc. from the German University in Cairo.</p>
+          <div class="bio" tabindex="0" role="region" aria-label="Amr Abdelraouf talk and biography">
+            <h4 class="talk-title">Multimodal Geospatial Map Digital Twins</h4>
+            <p class="talk-status">Tentative title and abstract</p>
+            <h4>Abstract</h4>
+            <p>Digital maps are a foundational technology for routing and navigation. However, building and maintaining accurate, up-to-date digital maps at scale remains a significant challenge that benefits from integrating complementary data modalities.</p>
+            <p>Crowdsourced platforms such as OpenStreetMap provide a valuable starting point, but their completeness and accuracy can vary. Satellite and aerial imagery offer broad geographic coverage, yet face challenges from vegetation occlusion and complex, multi-level road structures, such as tunnels and overpasses. Street-level imagery provides detailed, high-fidelity observations of the environment, but requires bridging the gap between ground-level and top-down perspectives for reliable map feature association.</p>
+            <p>In this talk, we explore how these complementary data sources can be leveraged to build and maintain geospatial digital twins, focusing on three key map elements: roads, buildings, and traffic signs. We also discuss the detection of road closures as a critical component of keeping digital maps current and actionable.</p>
+            <h4>Biography</h4>
+            <p>Amr Abdelraouf is an Applied Scientist at Amazon Last Mile, where he develops computer vision and machine learning solutions for geospatial mapping and driver safety. His research interests include applied CV/ML, resource-constrained and on-device AI, connected autonomous vehicles, and intelligent transportation systems. Prior to joining Amazon, he was a Research Scientist at Toyota InfoTech Labs. He holds a Ph.D. from the University of Central Florida, an M.Sc. from the Technical University of Munich, and a B.Sc. from the German University in Cairo.</p>
+          </div>
         </div>
         <div class="profile-card">
           <img src="Images/Speakers/Soheil Sabri.jpg" alt="Soheil Sabri" class="profile-img profile-soheil">
           <h3>Dr. Soheil Sabri</h3>
           <p class="affiliation">Assistant Professor, University of Central Florida</p>
-          <p class="bio" tabindex="0" role="region" aria-label="Soheil Sabri biography">Dr. Soheil Sabri is an Assistant Professor at the University of Central Florida's School of Modeling, Simulation and Training, where he directs the Urban Digital Twin Lab. His research focuses on urban digital twins, geospatial AI, and multi-dimensional (3D/4D) planning support systems.</p>
+          <div class="bio" tabindex="0" role="region" aria-label="Soheil Sabri talk and biography">
+            <h4>Biography</h4>
+            <p>Dr. Soheil Sabri is an Assistant Professor at the University of Central Florida's School of Modeling, Simulation and Training, where he directs the Urban Digital Twin Lab. His research focuses on urban digital twins, geospatial AI, and multi-dimensional (3D/4D) planning support systems.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -159,7 +177,7 @@
           </div>
           <div class="schedule-row">
             <span class="schedule-time">8:40 to 9:15 AM</span>
-            <span class="schedule-desc">Invited Talk 1: Dr. Sarah Ostadabbas</span>
+            <span class="schedule-desc">Invited Talk 1: Dr. Sarah Ostadabbas<br>From One View to a Persistent World: Toward Explorable World Models for Autonomous Mobility</span>
           </div>
           <div class="schedule-row">
             <span class="schedule-time">9:15 to 9:35 AM</span>
@@ -167,7 +185,7 @@
           </div>
           <div class="schedule-row">
             <span class="schedule-time">9:35 to 10:10 AM</span>
-            <span class="schedule-desc">Invited Talk 2: Dr. Amr Abdelraouf</span>
+            <span class="schedule-desc">Invited Talk 2: Dr. Amr Abdelraouf<br>Multimodal Geospatial Map Digital Twins (tentative)</span>
           </div>
           <div class="schedule-row">
             <span class="schedule-time">10:10 to 10:30 AM</span>
